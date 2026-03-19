@@ -1,0 +1,16 @@
+.{
+    .name = .linux0_12_zig,
+    .version = "0.0.0",
+    .fingerprint = 0x9e09_c23b_d76a_896b,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "run.sh",
+        "README.md",
+        "src",
+        "tools",
+        ".gitignore",
+    },
+}
