@@ -3,5 +3,6 @@
 pub const printk = @import("printk.zig");
 pub const panic = @import("panic.zig");
 pub const sched = @import("sched.zig");
+pub const serial = @import("serial.zig");
 pub const syscall = @import("syscall.zig");
 pub const traps = @import("traps.zig"); // trap_init, 异常/IDT

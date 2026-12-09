@@ -1,3 +1,4 @@
 .zig-cache/
+.zig-toolchain
 zig-out/
 *.o

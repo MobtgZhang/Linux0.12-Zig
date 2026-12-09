@@ -19,7 +19,7 @@ pub const Global: u64 = 1 << 8;
 pub const NoExecute: u64 = 1 << 63;
 
 /// 四级页表项（12 位偏移，52 位以下为物理页帧号）
-pub const PageTableEntry = packed struct {
+pub const PageTableEntry = bitpack struct(u64) {
     present: bool = false,
     writable: bool = false,
     user: bool = false,

@@ -41,4 +41,5 @@ pub const BootInfo = struct {
     descriptor_stride: usize,
     /// 描述符条数
     descriptor_count: usize,
+    unix_seconds: u32 = 0,
 };
