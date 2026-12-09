@@ -10,3 +10,14 @@ pub const mm = @import("mm/root.zig");
 pub const fs = @import("fs/root.zig");
 pub const lib = @import("lib/root.zig");
 pub const init = @import("init/root.zig");
+
+test {
+    _ = fs.vfs;
+    _ = mm.frame;
+    _ = @import("mm/user_space.zig");
+    _ = @import("mm/swap.zig");
+    _ = @import("fs/aout.zig");
+    _ = @import("user/syntax.zig");
+    _ = @import("user/glob.zig");
+    _ = @import("kernel/terminal.zig");
+}
